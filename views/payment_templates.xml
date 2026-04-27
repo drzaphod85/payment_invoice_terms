@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Intentionally empty.
+
+    The dynamic checkout label ("Invoice — 30 Days Net") is now provided
+    by `payment.provider.display_name`, which is computed with a
+    `@api.depends_context('uid')` decorator so it returns the current
+    customer's payment term.
+
+    QWeb template inheritance for the per-method label is fragile in
+    Odoo 18+ because the payment method picker is rendered by Owl
+    components, not pure QWeb. If we later need a checkout-only label
+    distinct from `display_name`, the right hook is the Owl
+    `paymentMethod` component, not this XML file.
+-->
+<odoo/>

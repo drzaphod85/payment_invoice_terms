@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!--
+        Backend form-view extension: surface the new behavior toggles
+        on the Payment Provider form.
+    -->
+    <record id="view_payment_provider_form_invoice_terms" model="ir.ui.view">
+        <field name="name">payment.provider.form.invoice_terms</field>
+        <field name="model">payment.provider</field>
+        <field name="inherit_id" ref="payment.payment_provider_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Customer Terms"
+                      name="invoice_terms_settings"
+                      invisible="code != 'invoice_terms'">
+                    <group>
+                        <group string="Eligibility">
+                            <field name="require_payment_term"/>
+                            <field name="enforce_credit_limit"/>
+                            <field name="block_on_overdue"/>
+                        </group>
+                        <group string="Invoicing">
+                            <field name="auto_send_invoice"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert">
+                        <p>
+                            <strong>How it works.</strong> When a logged-in
+                            customer with a configured payment term selects
+                            this method at checkout, the order is confirmed
+                            and a customer invoice is automatically created
+                            using the partner's payment term
+                            (<code>res.partner.property_payment_term_id</code>).
+                        </p>
+                        <p>
+                            Use the toggles above to gate the method on
+                            credit limit and overdue receivables.
+                        </p>
+                    </div>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

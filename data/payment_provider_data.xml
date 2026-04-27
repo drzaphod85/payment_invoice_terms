@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <!--
+        Seed payment.provider record. The post-init hook
+        (`setup_provider`) takes care of creating one record per company
+        the very first time the module is installed; this is just the
+        default template that the framework looks up by `code`.
+    -->
+    <record id="payment_provider_invoice_terms" model="payment.provider">
+        <field name="name">Invoice with Customer Terms</field>
+        <field name="code">invoice_terms</field>
+        <field name="state">disabled</field>
+        <field name="is_published" eval="False"/>
+        <field name="payment_method_ids" eval="[(5, 0, 0)]"/>
+        <field name="require_payment_term" eval="True"/>
+        <field name="enforce_credit_limit" eval="True"/>
+        <field name="block_on_overdue" eval="True"/>
+        <field name="auto_send_invoice" eval="False"/>
+        <field name="pre_msg">
+            <![CDATA[
+            <p>
+                Your order will be confirmed and an invoice will be issued
+                using your account's payment terms.
+            </p>
+            ]]>
+        </field>
+    </record>
+
+    <!--
+        A dedicated payment.method record so the checkout framework has
+        something to render. It is linked to the provider on install.
+    -->
+    <record id="payment_method_invoice_terms" model="payment.method">
+        <field name="name">Invoice (Customer Terms)</field>
+        <field name="code">invoice_terms</field>
+        <field name="sequence">90</field>
+    </record>
+
+</odoo>
