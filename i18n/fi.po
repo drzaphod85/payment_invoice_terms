@@ -1,0 +1,146 @@
+# Translation of payment_invoice_terms — Finnish.
+# Copyright (C) Familjen Larsson
+# This file is distributed under the same license as the module.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-04-27\n"
+"Last-Translator: Familjen Larsson <lasse@familjenlarsson.eu>\n"
+"Language-Team: Finnish\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: payment_invoice_terms
+#: model:ir.module.module,shortdesc:payment_invoice_terms.module_payment_invoice_terms
+msgid "Payment Provider: Invoice with Customer Terms"
+msgstr "Maksupalveluntarjoaja: Lasku asiakkaan ehdoilla"
+
+#. module: payment_invoice_terms
+#: model:ir.module.module,summary:payment_invoice_terms.module_payment_invoice_terms
+msgid "eCommerce payment method that uses the customer's payment terms"
+msgstr "Verkkokaupan maksutapa, joka käyttää asiakkaan maksuehtoja"
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields.selection,name:payment_invoice_terms.selection__payment_provider__code__invoice_terms
+msgid "Invoice with Customer Terms"
+msgstr "Lasku asiakkaan ehdoilla"
+
+#. module: payment_invoice_terms
+#: model:payment.method,name:payment_invoice_terms.payment_method_invoice_terms
+msgid "Invoice (Customer Terms)"
+msgstr "Lasku (asiakkaan ehdot)"
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,field_description:payment_invoice_terms.field_payment_provider__require_payment_term
+msgid "Require Customer Payment Term"
+msgstr "Vaadi asiakkaan maksuehdot"
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,help:payment_invoice_terms.field_payment_provider__require_payment_term
+msgid ""
+"If enabled, the provider is hidden in checkout when the partner has no "
+"payment term configured."
+msgstr ""
+"Käytössä ollessa palveluntarjoaja piilotetaan kassalla, jos asiakkaalle "
+"ei ole määritetty maksuehtoja."
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,field_description:payment_invoice_terms.field_payment_provider__enforce_credit_limit
+msgid "Enforce Credit Limit"
+msgstr "Pakota luottoraja"
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,help:payment_invoice_terms.field_payment_provider__enforce_credit_limit
+msgid ""
+"Hide the provider in checkout if the partner's outstanding credit plus the "
+"current order amount exceeds the partner's credit_limit (when credit_limit "
+"> 0)."
+msgstr ""
+"Piilota palveluntarjoaja kassalla, jos asiakkaan avoin luotto sekä "
+"nykyinen tilauksen summa ylittää asiakkaan luottorajan (kun luottoraja "
+"> 0)."
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,field_description:payment_invoice_terms.field_payment_provider__block_on_overdue
+msgid "Block on Overdue Receivables"
+msgstr "Estä erääntyneiden saatavien yhteydessä"
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,help:payment_invoice_terms.field_payment_provider__block_on_overdue
+msgid ""
+"Hide the provider in checkout when the partner has any overdue receivable "
+"journal items."
+msgstr ""
+"Piilota palveluntarjoaja kassalla, kun asiakkaalla on erääntyneitä "
+"saatavia."
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,field_description:payment_invoice_terms.field_payment_provider__auto_send_invoice
+msgid "Auto-send Invoice by Email"
+msgstr "Lähetä lasku automaattisesti sähköpostilla"
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,help:payment_invoice_terms.field_payment_provider__auto_send_invoice
+msgid ""
+"When enabled the auto-created invoice is sent to the customer right away. "
+"Otherwise it is posted but not sent."
+msgstr ""
+"Käytössä ollessa automaattisesti luotu lasku lähetetään asiakkaalle "
+"välittömästi. Muutoin se kirjataan mutta ei lähetetä."
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid "Customer Terms"
+msgstr "Asiakkaan ehdot"
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid "Eligibility"
+msgstr "Kelpoisuus"
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid "Invoicing"
+msgstr "Laskutus"
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid "How it works."
+msgstr "Näin se toimii."
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid ""
+"When a logged-in customer with a configured payment term selects this "
+"method at checkout, the order is confirmed and a customer invoice is "
+"automatically created using the partner's payment term"
+msgstr ""
+"Kun kirjautunut asiakas, jolle on määritetty maksuehdot, valitsee tämän "
+"tavan kassalla, tilaus vahvistetaan ja asiakaslasku luodaan "
+"automaattisesti asiakkaan maksuehdoilla"
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid ""
+"Use the toggles above to gate the method on credit limit and overdue "
+"receivables."
+msgstr ""
+"Käytä yllä olevia kytkimiä rajoittaaksesi tavan luottorajan ja "
+"erääntyneiden saatavien perusteella."
+
+#. module: payment_invoice_terms
+#. odoo-python
+#: code:addons/payment_invoice_terms/models/payment_provider.py:0
+msgid "Invoice — %(term)s"
+msgstr "Lasku — %(term)s"
+
+#. module: payment_invoice_terms
+#. odoo-python
+#: code:addons/payment_invoice_terms/models/payment_provider.py:0
+msgid "%(name)s — %(term)s"
+msgstr "%(name)s — %(term)s"

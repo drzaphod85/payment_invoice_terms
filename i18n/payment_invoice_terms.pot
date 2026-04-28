@@ -14,8 +14,35 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: payment_invoice_terms
+#: model:ir.module.module,shortdesc:payment_invoice_terms.module_payment_invoice_terms
+msgid "Payment Provider: Invoice with Customer Terms"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model:ir.module.module,summary:payment_invoice_terms.module_payment_invoice_terms
+msgid "eCommerce payment method that uses the customer's payment terms"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields.selection,name:payment_invoice_terms.selection__payment_provider__code__invoice_terms
+msgid "Invoice with Customer Terms"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model:payment.method,name:payment_invoice_terms.payment_method_invoice_terms
+msgid "Invoice (Customer Terms)"
+msgstr ""
+
+#. module: payment_invoice_terms
 #: model:ir.model.fields,field_description:payment_invoice_terms.field_payment_provider__require_payment_term
 msgid "Require Customer Payment Term"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,help:payment_invoice_terms.field_payment_provider__require_payment_term
+msgid ""
+"If enabled, the provider is hidden in checkout when the partner has no "
+"payment term configured."
 msgstr ""
 
 #. module: payment_invoice_terms
@@ -24,8 +51,23 @@ msgid "Enforce Credit Limit"
 msgstr ""
 
 #. module: payment_invoice_terms
+#: model:ir.model.fields,help:payment_invoice_terms.field_payment_provider__enforce_credit_limit
+msgid ""
+"Hide the provider in checkout if the partner's outstanding credit plus the "
+"current order amount exceeds the partner's credit_limit (when credit_limit "
+"> 0)."
+msgstr ""
+
+#. module: payment_invoice_terms
 #: model:ir.model.fields,field_description:payment_invoice_terms.field_payment_provider__block_on_overdue
 msgid "Block on Overdue Receivables"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model:ir.model.fields,help:payment_invoice_terms.field_payment_provider__block_on_overdue
+msgid ""
+"Hide the provider in checkout when the partner has any overdue receivable "
+"journal items."
 msgstr ""
 
 #. module: payment_invoice_terms
@@ -34,6 +76,55 @@ msgid "Auto-send Invoice by Email"
 msgstr ""
 
 #. module: payment_invoice_terms
+#: model:ir.model.fields,help:payment_invoice_terms.field_payment_provider__auto_send_invoice
+msgid ""
+"When enabled the auto-created invoice is sent to the customer right away. "
+"Otherwise it is posted but not sent."
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid "Customer Terms"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid "Eligibility"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid "Invoicing"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid "How it works."
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid ""
+"When a logged-in customer with a configured payment term selects this "
+"method at checkout, the order is confirmed and a customer invoice is "
+"automatically created using the partner's payment term"
+msgstr ""
+
+#. module: payment_invoice_terms
+#: model_terms:ir.ui.view,arch_db:payment_invoice_terms.view_payment_provider_form_invoice_terms
+msgid ""
+"Use the toggles above to gate the method on credit limit and overdue "
+"receivables."
+msgstr ""
+
+#. module: payment_invoice_terms
+#. odoo-python
 #: code:addons/payment_invoice_terms/models/payment_provider.py:0
 msgid "Invoice — %(term)s"
+msgstr ""
+
+#. module: payment_invoice_terms
+#. odoo-python
+#: code:addons/payment_invoice_terms/models/payment_provider.py:0
+msgid "%(name)s — %(term)s"
 msgstr ""
